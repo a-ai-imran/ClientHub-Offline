@@ -4,7 +4,20 @@
 
 An offline Java desktop application designed for photography, event management and service-based businesses. Developed as an Advanced Programming (Java) project.
 
-**Original course project:** Abdullah Al Imran and Shujoy Babu Shill.
+**Course Supervisor:** [M. A. Nur Quraishi](https://mail.bubt.edu.bd/department/department-of-computer-science-engineering/faculty/profile/MANQ), Lecturer, Department of CSE, BUBT.
+
+## Interface Preview
+
+Compiled Swing UI previews with fictional sample data (not a hosted web demo).
+
+| Light mode | Dark mode |
+| --- | --- |
+| ![Authority Dashboard — light](ClientHub_Authority_Light.png) | ![Authority Dashboard — dark](ClientHub_Authority_Dark.png) |
+| Authority Dashboard | Authority Dashboard |
+| ![Client Portal — light](ClientHub_Client_Light.png) | ![Client Portal — dark](ClientHub_Client_Dark.png) |
+| Client Portal | Client Portal |
+| ![Login — light](ClientHub_Login_Light.png) | ![Login — dark](ClientHub_Login_Dark.png) |
+| Login | Login |
 
 ## Features
 
@@ -64,15 +77,3 @@ The project separates the Swing UI, SQLite data access, event models, validation
 ## Important limitations
 
 - This is a **local desktop application**, not an internet-hosted booking service. Both roles operate on one installation/database.
-- A payment claim records information about an external payment. Approval by Authority does not transfer money or integrate with bKash/Nagad.
-- A free calendar date means no confirmed local booking is recorded. Requests are not guaranteed reservations until approved.
-- Backups cover the SQLite database. Separate profile photos and exported documents stay on the device.
-- Avoid publishing personal data or backups; use the application with a strong, unique password and a securely managed device.
-
-## Verification
-
-The release was compiled with Java 21 and exercised using isolated synthetic SQLite databases, including client ownership, password storage/recovery, booking validation, payment verification, date selection and backup/restore tests. It was also smoke-tested on the project author's PC.
-
-## Roadmap
-
-A separate future online version could provide remote client access and a server-backed database. Version 1.1 remains offline.
