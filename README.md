@@ -4,7 +4,7 @@
 
 An offline Java desktop application designed for photography, event management and service-based businesses. Developed as an Advanced Programming (Java) project.
 
-**Course Supervisor:** [M. A. Nur Quraishi](https://mail.bubt.edu.bd/department/department-of-computer-science-engineering/faculty/profile/MANQ), Lecturer, Department of CSE, BUBT.
+**Course Supervisor:** [M. A. Nur Quraishi](https://mail.bubt.edu.bd/department/department-of-computer-science-engineering/faculty/profile/MANQ) (@Nur-Quraishi), Lecturer, Department of Computer Science and Engineering, Bangladesh University of Business and Technology (BUBT).
 
 ## Interface Preview
 
@@ -67,13 +67,3 @@ java -jar target/BookingManager-1.1.0.jar
 ```
 
 Alternatively, open the folder in IntelliJ IDEA as a Maven project and run `com.bookingmanager.bookingmanager.Main`.
-
-The application creates its own local database in `~/.clienthub/`. No existing customer database is included in this repository. On first launch, select Authority and choose Login to create the initial admin account with your own strong password and save the private recovery code. There is no built-in login password. Use **My Profile → Manage Authority** to manage Authority accounts or change your password. Legacy password values upgrade to salted PBKDF2 hashes on successful login; new passwords are hashed when saved.
-
-## Architecture
-
-The project separates the Swing UI, SQLite data access, event models, validation exceptions, notifications and invoice exporting. Database queries use prepared statements. Client ownership and payment updates use account and booking IDs.
-
-## Important limitations
-
-- This is a **local desktop application**, not an internet-hosted booking service. Both roles operate on one installation/database.
