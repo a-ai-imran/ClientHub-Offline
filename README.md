@@ -4,7 +4,7 @@
 
 An offline Java desktop application designed for photography, event management and service-based businesses. Developed as an Advanced Programming (Java) project.
 
-**Course Supervisor:** [M. A. Nur Quraishi](https://mail.bubt.edu.bd/department/department-of-computer-science-engineering/faculty/profile/MANQ) (@Nur-Quraishi), Lecturer, Department of Computer Science and Engineering, Bangladesh University of Business and Technology (BUBT).
+**Course Supervisor:** [M. A. Nur Quraishi](https://mail.bubt.edu.bd/department/department-of-computer-science-engineering/faculty/profile/MANQ) ([@Nur-Quraishi](https://github.com/Nur-Quraishi)), Lecturer, Department of Computer Science and Engineering, Bangladesh University of Business and Technology (BUBT).
 
 ## Interface Preview
 
@@ -47,23 +47,3 @@ Compiled Swing UI previews with fictional sample data (not a hosted web demo).
 | Language | Java 21 |
 | Desktop UI | Java Swing, FlatLaf |
 | Data | SQLite via JDBC |
-| Documents | OpenPDF |
-| Build | Maven |
-
-## Getting started
-
-Install **JDK 21** and Maven, or use the included Maven Wrapper.
-
-Windows:
-```powershell
-.\mvnw.cmd clean package
-java -jar target\BookingManager-1.1.0.jar
-```
-
-macOS / Linux:
-```bash
-./mvnw clean package
-java -jar target/BookingManager-1.1.0.jar
-```
-
-Alternatively, open the folder in IntelliJ IDEA as a Maven project and run `com.bookingmanager.bookingmanager.Main`.
